@@ -213,14 +213,8 @@ horizonte_previsao: int = 30    # Dias de previsão
 
 ---
 
-## 📝 Licença
 
-Este projeto é de código aberto para fins educacionais e de pesquisa.
 
----
 
-## 👤 Autor
-
-**Luiz Tiago Wilcke**
 
 
